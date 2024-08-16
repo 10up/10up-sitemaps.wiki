@@ -45,6 +45,7 @@ Verify that It indexes all public posts, post type archives, and taxonomy term a
 
 ### **Expected Result:**
 All public posts, post type archives, and taxonomy term archives. Images are parsed and included in posts.
+
 ---
 ### **Translated content**
 Translated content needs to be manually filtered in via tenup_sitemaps_term_translations.
