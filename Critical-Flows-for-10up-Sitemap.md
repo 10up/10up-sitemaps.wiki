@@ -1,0 +1,3 @@
+| User Type | Flow Area                             | Flow Name                                                                     | Testing Instruction                                                                                                                                                                        | E2E Status |
+|-----------|--------------|-------------------------------------|-----------------------------------------------------------------|--------|
+| Backend  | Plugin Activation | Ensure the seamless installation and activation of the 10up-sitemap. | [Refer](https://github.com/10up/10up-sitemaps/wiki/Testing-instructions-for-critical-flows#plugin-activation)  
