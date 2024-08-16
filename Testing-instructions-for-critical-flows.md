@@ -21,6 +21,7 @@ No activation errors or conflicts with other plugins should be displayed.
 
 ### **Expected Result:**
 Sitemaps should be generated and displayed in the terminal
+
 ---
 ### **Generate sitemap with range**
 Verify the --range option can be used to only index information within a specified age range.
@@ -32,6 +33,7 @@ Verify the --range option can be used to only index information within a specifi
 
 ### **Expected Result:**
 This would create a sitemap that indexes content created/updated within the last 12 months
+
 ---
 ### **Public Posts indexes**
 Verify that It indexes all public posts, post type archives, and taxonomy term archives. Images are parsed and included in posts.
@@ -54,4 +56,5 @@ Translated content needs to be manually filtered in via tenup_sitemaps_term_tran
 
 ### **Expected Result:**
 Translated content should be manually filtered when you run the command.
+
 ---
